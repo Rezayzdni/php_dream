@@ -1,0 +1,118 @@
+
+
+@font-face {
+    font-family: "b-yekan";
+    src: url(../fonts/iranyekanwebregular.eot) format('eot'),
+    url(../fonts/iranyekanwebregular.ttf) format('ttf'),
+    url(../fonts/iranyekanwebregular.woff) format('woff');
+}
+
+body{
+    direction: rtl;
+    font-family: "b-yekan";
+    background-color: #ffffff;
+}
+
+
+
+
+
+
+  
+
+@font-face {
+    font-family: "b-yekan";
+    src: url(../fonts/iranyekanwebregular.eot) format('eot'),
+    url(../fonts/iranyekanwebregular.ttf) format('ttf'),
+    url(../fonts/iranyekanwebregular.woff) format('woff');
+}
+
+
+
+
+.btn-group{
+    direction: ltr;
+}
+
+#close{
+    transition: background-color 0.3s ease, color 0.1s ease;
+}
+
+#close:hover{
+    color: red;
+    cursor: pointer;
+}
+
+#quanitity-input{
+    width: 50px;
+    text-align: center;
+    border-color: #0d6efd;
+}
+
+
+
+.navbar-brand img{
+    width: 107px;
+    height: 28px;
+}
+
+
+
+#pattern-header{
+    background: #606060;
+}
+
+
+
+#height-content{
+    height: 70vh;
+}
+
+#js-test{
+    text-align: center;
+    margin-top: 20px;
+    color:brown;
+}
+
+.grid-t{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+.grid-t div{
+    background: #CCC;
+    text-align: center;
+    padding: 10px;
+}
+
+.res-index img,
+.res-cart img{
+    height: 150px;
+    object-fit: contain;
+
+}
+
+.res-single img{
+    height: 250px;
+    object-fit: contain;
+
+}
+
+.res-index .col-lg-3 .card{
+    height: 300px;
+}
+
+@media (max-width:992px)
+{
+    .w-50{
+        width: 100% !important;
+    }
+}
+
+
+
+
+
+

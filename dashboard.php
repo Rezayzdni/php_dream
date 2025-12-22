@@ -29,7 +29,7 @@ if (isset($_SESSION["role"])) {
           <th scope="col">email</th>
           <th scope="col">phone number</th>
           <th scope="col">profile picture</th>
-          <th scope="col">data registered</th>
+          <th scope="col">date registered</th>
           <th scope="col">role</th>
           <th scope="col">action to make</th>
         </tr>
